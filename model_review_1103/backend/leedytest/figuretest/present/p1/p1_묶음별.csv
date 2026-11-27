@@ -1,0 +1,5 @@
+﻿group,n,score_med,alert
+P1|clean|multi,4207,0.184,0.073
+P1|clean|single,147716,0.15,0.048
+P1|shot|multi,2074,0.22,0.082
+P1|shot|single,67,0.126,0.075

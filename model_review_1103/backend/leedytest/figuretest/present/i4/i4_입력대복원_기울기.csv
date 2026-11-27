@@ -1,0 +1,9 @@
+﻿feature,slope_train,slope_all
+pump_resid,0.669,0.664
+r_phys,0.78,0.659
+t_self,1.003,1.0
+decel_half_sec,0.666,0.638
+release_half_sec,0.674,0.655
+ft_cv,0.97,0.968
+pt_std,0.817,0.793
+P0,0.823,0.822
