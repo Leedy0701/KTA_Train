@@ -1,0 +1,15 @@
+﻿incident_id,pump,warning_onset_kst,first_in_window,last_in_window,hours_before_incident,n_detections,reasons,cause_pump,expected_reason_hit,continues_after_work,message_last
+P01,I2,2026-10-15 18:58:21.534,2026-10-15 18:58:21.494,2026-10-17 23:35:17.835,30.4,217,pump_head_resistance_high,False,False,pump_head_resistance_high,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2
+P01,P2,2026-10-15 18:58:21.534,2026-10-15 18:58:21.494,2026-10-17 20:15:40.662,33.7,41,pump_head_resistance_high,True,False,pump_head_resistance_high,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2
+P02,I7,2026-10-15 18:59:26.015,2026-10-15 18:59:25.993,2026-10-19 20:18:08.270,3.9,29,pump_line_resistance_low,False,False,pump_line_resistance_low,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심)
+P02,P7,2026-10-15 22:29:03.012,2026-10-15 22:29:02.989,2026-10-16 07:30:25.573,88.7,14,pump_line_resistance_high;pump_response_change,True,False,pump_line_resistance_high,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승 — 같은 시각 다른 펌프 2대도 같은 판정 (재료 온도·공정 조건 등 공통 원인 확인)
+P02,P7,2026-10-17 06:57:02.215,2026-10-17 06:57:02.193,2026-10-19 23:42:47.422,0.5,64,pump_line_resistance_high,True,False,pump_line_resistance_high,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승
+P03,I7,2026-10-15 18:59:26.015,2026-10-20 11:30:30.186,2026-10-25 08:50:00.623,49.8,32,pump_head_resistance_high;pump_line_resistance_high;pump_line_resistance_low,True,True,pump_head_resistance_high;pump_line_resistance_high,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승
+P03,I7,2026-10-26 07:00:57.847,2026-10-26 07:00:57.823,2026-10-27 07:00:02.929,3.7,203,pump_head_resistance_high,True,True,pump_head_resistance_high,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD4-1 P7·I7
+P03,P7,2026-10-17 06:57:02.215,2026-10-20 11:38:58.377,2026-10-24 22:37:52.318,60.0,633,pump_head_resistance_high;pump_line_resistance_high,True,True,pump_head_resistance_high,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD4-1 P7·I7
+P03,P7,2026-10-26 07:00:57.847,2026-10-26 07:00:57.823,2026-10-27 10:28:48.444,0.2,242,pump_head_resistance_high,True,True,pump_head_resistance_high,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD4-1 P7·I7
+P04,I7,2026-10-15 18:59:26.015,2026-10-22 20:10:36.179,2026-10-25 08:50:00.623,106.8,18,pump_head_resistance_high;pump_line_resistance_high;pump_line_resistance_low,True,True,pump_line_resistance_high,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승
+P04,I7,2026-10-26 07:00:57.847,2026-10-26 07:00:57.823,2026-10-29 17:45:18.870,1.9,226,pump_head_resistance_high;pump_line_resistance_high,True,True,pump_line_resistance_high,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승
+P04,P7,2026-10-17 06:57:02.215,2026-10-22 20:20:11.992,2026-10-24 22:37:52.318,117.0,284,pump_head_resistance_high;pump_line_resistance_high,True,True,,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD4-1 P7·I7
+P04,P7,2026-10-26 07:00:57.847,2026-10-26 07:00:57.823,2026-10-28 09:17:57.777,34.4,338,pump_head_resistance_high,True,True,,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD4-1 P7·I7
+P04,P7,2026-10-29 08:36:38.255,2026-10-29 08:36:38.229,2026-10-29 12:11:58.225,7.5,8,pump_pattern,True,False,pump_pattern,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름

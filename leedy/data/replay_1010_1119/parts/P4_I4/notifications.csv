@@ -1,0 +1,33 @@
+﻿time,relay,reason,priority,type,message,show,pump,pumps,head,part,level,evidence,relay_fallback,label
+2026-10-10 21:48:06.995137,Scale_Out___PT_P4,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,P4,['P4'],HD2/2,flowmeter,알림,0.8328432220295873,True,2-2펌프 HARD
+2026-10-19 07:14:01.660170,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.7916878163141146,False,2-2펌프 HARD
+2026-10-21 16:26:16.882043,Scale_Out___PT_P4,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,P4,['P4'],HD2/2,flowmeter,알림,0.9396395932779698,True,2-2펌프 HARD
+2026-10-21 16:55:00.310838,Scale_Out___PT_I4,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,I4,['I4'],HD2/2,flowmeter,알림,0.7792211670788329,True,2-2펌프 MDI
+2026-10-22 07:12:33.876154,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.5721760919069767,False,2-2펌프 HARD
+2026-10-24 22:30:34.325668,Scale_Out___PT_P4,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,P4,['P4'],HD2/2,flowmeter,알림,0.8104951581194288,True,2-2펌프 HARD
+2026-10-26 07:49:29.044837,Scale_Out___PT_I4,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I4,['I4'],HD2/2,pump,알림,,True,2-2펌프 MDI
+2026-10-27 07:23:10.519119,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.7075805839746954,False,2-2펌프 HARD
+2026-10-27 21:58:47.249352,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,0.7146956854667146,False,2-2펌프 MDI
+2026-10-28 07:08:54.513837,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.7716622501754058,False,2-2펌프 HARD
+2026-10-29 07:14:20.331288,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.9045873608978616,False,2-2펌프 HARD
+2026-10-30 07:22:39.802213,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,1.0191801797772748,False,2-2펌프 HARD
+2026-11-02 20:33:56.911971,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,1.2538569142941718,False,2-2펌프 MDI
+2026-11-03 07:17:17.618637,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.8107038832714846,False,2-2펌프 HARD
+2026-11-03 07:19:45.996422,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,0.8880211039284064,False,2-2펌프 MDI
+2026-11-05 07:14:21.424161,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.6539127243035145,False,2-2펌프 HARD
+2026-11-06 20:38:51.242510,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.6936146951509918,False,2-2펌프 HARD
+2026-11-09 07:16:16.186463,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.9443042055155816,False,2-2펌프 HARD
+2026-11-09 12:47:44.939467,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,0.5757754976084918,False,2-2펌프 MDI
+2026-11-11 07:19:56.225481,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.7079018575526927,False,2-2펌프 HARD
+2026-11-12 07:24:07.087299,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.6440728032719546,False,2-2펌프 HARD
+2026-11-12 13:10:55.223818,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,1.014919141823961,False,2-2펌프 MDI
+2026-11-14 07:09:16.891667,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.608251610387027,False,2-2펌프 HARD
+2026-11-14 19:09:23.526560,Scale_Out___PT_I4,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I4,['I4'],HD2/2,pump,알림,,True,2-2펌프 MDI
+2026-11-16 07:07:53.171236,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.8593973816168882,False,2-2펌프 HARD
+2026-11-16 10:26:40.779889,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,0.6991039624062898,False,2-2펌프 MDI
+2026-11-17 07:15:12.995368,Scale_Out___PT_P4,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,P4,['P4'],HD2/2,flowmeter,알림,0.9042356132308851,True,2-2펌프 HARD
+2026-11-17 09:21:32.560517,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,0.8084195804087242,False,2-2펌프 MDI
+2026-11-18 07:21:25.877743,Scale_Out___PT_P4,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,P4,['P4'],HD2/2,flowmeter,알림,0.8436157204601434,True,2-2펌프 HARD
+2026-11-18 09:28:30.298589,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,0.8658172479279643,False,2-2펌프 MDI
+2026-11-19 07:17:08.429248,Scale_Out___PT_I4,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I4,['I4'],HD2/2,pressure,알림,1.3045908890264877,False,2-2펌프 MDI
+2026-11-19 07:17:08.429248,Scale_Out___PT_P4,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P4,['P4'],HD2/2,pressure,알림,0.7336945224465666,False,2-2펌프 HARD

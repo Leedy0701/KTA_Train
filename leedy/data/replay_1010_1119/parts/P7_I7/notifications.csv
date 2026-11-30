@@ -1,0 +1,64 @@
+﻿time,relay,reason,priority,type,message,show,pump,pumps,head,part,level,evidence,relay_fallback,label
+2026-10-10 07:01:08.593632,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,1.7116882467001555,False,4펌프 ISO
+2026-10-10 21:52:29.447964,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-10-12 06:57:02.193015,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,1.4060383562045016,False,4펌프 ISO
+2026-10-12 09:11:57.031770,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,0.5777777777777777,False,4펌프 CUSH
+2026-10-13 07:02:09.386940,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,0.9942104885933276,False,4펌프 ISO
+2026-10-13 20:15:07.274020,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,1.1666666666666667,False,4펌프 CUSH
+2026-10-14 07:00:55.664956,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,0.7238494250449838,False,4펌프 ISO
+2026-10-14 07:01:25.493129,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,0.7087213772914696,False,4펌프 CUSH
+2026-10-15 07:01:45.314970,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,0.916967319295297,False,4펌프 ISO
+2026-10-15 07:02:50.205030,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,0.7888888888888889,False,4펌프 CUSH
+2026-10-16 06:57:45.329407,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,1.0093507233508898,False,4펌프 ISO
+2026-10-16 07:01:08.996258,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,0.7651453976955387,False,4펌프 CUSH
+2026-10-17 06:57:02.188509,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,0.9472182432987915,False,4펌프 ISO
+2026-10-17 06:57:02.188509,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,1.6290820748822727,False,4펌프 CUSH
+2026-10-19 06:59:26.004835,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,0.9725885012592876,False,4펌프 ISO
+2026-10-19 09:40:43.042009,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-10-20 06:56:57.805024,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,0.9703520191228137,False,4펌프 ISO
+2026-10-20 06:56:57.805024,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,0.936262836913632,False,4펌프 CUSH
+2026-10-21 06:59:31.769304,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,1.1197683336961282,False,4펌프 ISO
+2026-10-21 06:59:31.769304,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,1.0012087520130737,False,4펌프 CUSH
+2026-10-22 07:03:41.962198,Scale_Out___PT_I7,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I7,['I7'],HD4/1,pressure,알림,0.8167672951320446,False,4펌프 ISO
+2026-10-22 07:04:41.717710,Scale_Out___PT_P7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P7,['P7'],HD4/1,pressure,알림,1.0209330013226845,False,4펌프 CUSH
+2026-10-23 06:59:26.972934,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.472901413719737,False,4펌프 ISO
+2026-10-23 07:10:09.650460,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.340345579975485, 'P7': 0.7758704914802075}",False,HD4-1 P7·I7
+2026-10-24 06:57:40.037397,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.3762683297640472,False,4펌프 ISO
+2026-10-24 07:01:20.706065,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.38747558698081, 'P7': 0.6666666666666667}",False,HD4-1 P7·I7
+2026-10-26 07:00:57.818757,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.4761427350769214,False,4펌프 ISO
+2026-10-26 07:06:01.451335,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.2847824874649194, 'P7': 0.808314819644633}",False,HD4-1 P7·I7
+2026-10-27 07:00:02.407950,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.377536183372171,False,4펌프 ISO
+2026-10-27 07:04:47.788953,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.3353115815672134, 'P7': 1.0526312141177052}",False,HD4-1 P7·I7
+2026-10-28 07:02:15.985996,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.246139911222524,False,4펌프 ISO
+2026-10-28 07:06:46.396103,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.3603246799464537, 'P7': 1.163592174755787}",False,HD4-1 P7·I7
+2026-10-29 06:59:18.349892,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.458994128191894,False,4펌프 ISO
+2026-10-29 08:25:05.353654,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-10-30 06:59:14.842571,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.289578654697026,False,4펌프 ISO
+2026-10-30 16:04:42.493991,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-10-31 07:13:15.729904,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.1911773989960475,False,4펌프 ISO
+2026-10-31 22:23:40.451904,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-02 06:56:05.576553,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.3686344721628476,False,4펌프 ISO
+2026-11-02 09:49:50.447991,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-03 06:58:50.377715,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.267439529716071,False,4펌프 ISO
+2026-11-03 18:39:24.941048,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-04 06:58:39.079177,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.4548020761290723,False,4펌프 ISO
+2026-11-05 06:59:37.788499,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.3385991234839985, 'P7': 0.5668571736958021}",False,HD4-1 P7·I7
+2026-11-06 06:59:55.221117,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.383852997186804,False,4펌프 ISO
+2026-11-06 09:13:39.327105,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-09 07:05:25.231297,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.3438049901565954,False,4펌프 ISO
+2026-11-09 07:05:25.231297,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-10 06:58:58.257828,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.3354027597453335,False,4펌프 ISO
+2026-11-11 06:56:12.980275,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.2621491625575274,False,4펌프 ISO
+2026-11-11 14:14:44.405556,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-12 07:14:35.720019,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.3211802943276783,False,4펌프 ISO
+2026-11-12 07:23:58.346153,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-13 07:00:31.860645,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.3081923943675022,False,4펌프 ISO
+2026-11-13 07:06:18.633100,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-14 06:58:46.184210,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.2982818670901706,False,4펌프 ISO
+2026-11-14 09:11:31.901422,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH
+2026-11-16 06:59:35.338769,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.2278464900056374,False,4펌프 ISO
+2026-11-16 07:01:23.387976,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.226874207045733, 'P7': 0.8333333333333334}",False,HD4-1 P7·I7
+2026-11-17 06:58:54.931544,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.2554897291338047,False,4펌프 ISO
+2026-11-18 06:57:12.810513,P00280,pump_head_resistance_high,1,pressure,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검),True,P7,"['P7', 'I7']",HD4/1,head,알림,"{'I7': 2.2498718533532376, 'P7': 0.8999999999999999}",False,HD4-1 P7·I7
+2026-11-19 06:58:42.117033,Scale_Out___PT_I7,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I7,['I7'],HD4/1,pressure,알림,2.1690739465357645,False,4펌프 ISO
+2026-11-19 09:07:34.220107,Scale_Out___PT_P7,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P7,['P7'],HD4/1,pump,알림,,True,4펌프 CUSH

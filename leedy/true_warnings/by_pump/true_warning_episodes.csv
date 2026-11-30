@@ -1,0 +1,16 @@
+﻿true_id,pump,streak_start,raised_kst,message_first,warn_periods,miss_periods,cleared_kst,still_active,last_detected_kst,n_detections,n_raw_warnings,reasons,max_level
+T0001,P2,2026-10-15,2026-10-17 06:50:32.313,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2,27,0,,True,2026-11-14 23:52:35.608,4245,6,pump_head_resistance_high;pump_line_resistance_high,주의
+T0002,I7,2026-10-15,2026-10-17 06:50:39.542,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),28,0,,True,2026-11-14 20:19:26.237,470,4,pump_head_resistance_high;pump_line_resistance_high;pump_line_resistance_low,주의
+T0003,P7,2026-10-15,2026-10-17 06:57:02.193,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승,26,0,,True,2026-11-14 09:18:56.008,1225,17,pump_head_resistance_high;pump_line_resistance_high;pump_pattern;pump_response_change,주의
+T0004,I2,2026-10-15,2026-10-17 07:23:12.878,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2,26,0,,True,2026-11-14 09:58:25.947,2404,12,pump_head_resistance_high;pump_line_resistance_high,주의
+T0005,P5,2026-10-15,2026-10-17 07:26:39.832,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,26,0,,True,2026-11-14 23:03:24.512,1529,14,pump_line_resistance_low;pump_pattern;pump_response_change,주의
+T0006,I6,2026-10-15,2026-10-17 10:38:14.331,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,27,0,,True,2026-11-14 15:38:07.685,504,22,pump_head_resistance_low;pump_line_resistance_high;pump_line_resistance_low;pump_pattern,주의
+T0007,P4,2026-10-16,2026-10-19 07:14:01.665,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승 — 같은 시각 다른 펌프 2대도 같은 판정 (재료 온도·공정 조건 등 공통 원인 확인),20,5,,True,2026-11-14 09:19:17.117,85,19,pump_flow_fluctuation;pump_flow_reading_high;pump_line_resistance_high;pump_pattern,주의
+T0008,I1,2026-10-16,2026-10-19 09:39:12.954,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,25,0,,True,2026-11-14 23:49:56.987,1475,20,pump_flowmeter_low;pump_line_resistance_high;pump_line_resistance_low;pump_pattern;pump_pump_output_low,주의
+T0009,I3,2026-10-20,2026-10-22 06:52:30.980,유량값 증가 · 같은 회전수 대비 유량 상승 (유량계·슬립 확인),6,5,2026-11-01,False,2026-10-29 09:07:37.662,27,5,pump_flow_reading_high;pump_pattern,주의
+T0010,I5,2026-10-21,2026-10-23 07:14:16.219,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,20,1,,True,2026-11-14 20:26:10.202,215,16,pump_line_resistance_high;pump_line_resistance_low;pump_pattern;pump_response_change,주의
+T0011,I4,2026-10-26,2026-10-28 11:49:22.054,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,3,2,2026-10-31,False,2026-10-28 11:49:58.643,8,3,pump_pattern,주의
+T0012,P3,2026-10-27,2026-10-29 07:47:13.516,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,4,3,2026-11-04,False,2026-10-31 09:26:02.472,32,4,pump_pattern;pump_response_change,주의
+T0013,I4,2026-11-06,2026-11-10 10:21:12.480,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,7,0,,True,2026-11-14 18:11:07.244,50,7,pump_line_resistance_low;pump_pattern,주의
+T0014,P3,2026-11-09,2026-11-11 14:07:20.301,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,4,2,,True,2026-11-13 19:14:00.927,16,4,pump_pattern,주의
+T0015,P6,2026-11-10,2026-11-12 09:09:44.051,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승,5,0,,True,2026-11-14 09:15:41.899,19,5,pump_head_resistance_low;pump_line_resistance_high,알림

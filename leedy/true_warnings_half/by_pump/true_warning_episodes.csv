@@ -1,0 +1,12 @@
+﻿true_id,pump,streak_start,raised_kst,message_first,warn_periods,miss_periods,cleared_kst,still_active,last_detected_kst,n_detections,n_raw_warnings,reasons,max_level
+T0001,I2,2026-10-15 15:00:00,2026-10-19 06:51:03.892,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2,11,3,2026-10-23 15:00:00,False,2026-10-22 08:21:21.664,408,4,pump_head_resistance_high,주의
+T0002,P2,2026-10-15 15:00:00,2026-10-19 06:51:03.892,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2,51,1,,True,2026-11-14 23:52:35.608,4245,6,pump_head_resistance_high;pump_line_resistance_high,주의
+T0003,I7,2026-10-15 15:00:00,2026-10-19 06:51:08.528,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),53,0,,True,2026-11-14 20:19:26.237,470,4,pump_head_resistance_high;pump_line_resistance_high;pump_line_resistance_low,주의
+T0004,P5,2026-10-15 15:00:00,2026-10-19 09:00:50.533,펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름,46,5,,True,2026-11-14 23:03:24.512,1529,14,pump_line_resistance_low;pump_pattern;pump_response_change,주의
+T0005,P7,2026-10-17 03:00:00,2026-10-20 15:32:34.979,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승,20,3,2026-10-30 15:00:00,False,2026-10-29 12:11:58.225,1065,3,pump_head_resistance_high;pump_line_resistance_high;pump_pattern,주의
+T0006,I6,2026-10-20 03:00:00,2026-10-22 16:16:33.317,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),22,7,2026-11-05 15:00:00,False,2026-11-04 07:36:53.730,293,10,pump_line_resistance_high;pump_line_resistance_low;pump_pattern,주의
+T0007,I2,2026-10-23 15:00:00,2026-10-27 07:03:37.178,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2,25,3,2026-11-10 15:00:00,False,2026-11-09 07:21:37.670,1653,6,pump_head_resistance_high,주의
+T0008,I6,2026-11-05 15:00:00,2026-11-09 15:39:06.873,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승,14,2,,True,2026-11-14 15:38:07.685,143,9,pump_head_resistance_low;pump_line_resistance_high;pump_line_resistance_low,주의
+T0009,I5,2026-11-06 03:00:00,2026-11-10 20:16:15.248,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승,14,0,,True,2026-11-14 20:26:10.202,126,3,pump_line_resistance_high;pump_pattern,주의
+T0010,I1,2026-11-10 15:00:00,2026-11-13 06:50:55.528,토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승,9,0,,True,2026-11-14 23:49:56.987,647,2,pump_flowmeter_low;pump_line_resistance_high,주의
+T0011,I2,2026-11-10 15:00:00,2026-11-13 07:05:26.657,헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2,7,2,,True,2026-11-14 09:58:25.947,343,2,pump_head_resistance_high;pump_line_resistance_high,주의

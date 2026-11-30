@@ -1,0 +1,14 @@
+﻿time,relay,reason,priority,type,message,show,pump,pumps,head,part,level,evidence,relay_fallback,label
+2026-10-10 22:21:24.908948,Scale_Out___PT_I3,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,I3,['I3'],HD2/1,flowmeter,알림,0.9586082770612828,True,2-1펌프 MDI
+2026-10-14 18:27:18.773692,Scale_Out___PT_P3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P3,['P3'],HD2/1,pump,알림,,True,2-1펌프 SOFT
+2026-10-14 18:39:52.283254,Scale_Out___PT_I3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I3,['I3'],HD2/1,pump,알림,,True,2-1펌프 MDI
+2026-10-20 18:55:57.515845,Scale_Out___PT_P3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P3,['P3'],HD2/1,pump,알림,,True,2-1펌프 SOFT
+2026-10-21 16:22:33.771003,Scale_Out___PT_I3,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,I3,['I3'],HD2/1,flowmeter,알림,1.0212591776347433,True,2-1펌프 MDI
+2026-10-22 07:38:33.467620,Scale_Out___PT_P3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P3,['P3'],HD2/1,pump,알림,,True,2-1펌프 SOFT
+2026-10-24 21:58:25.566404,Scale_Out___PT_I3,pump_flow_reading_high,4,flow,유량값 증가 · 같은 RPM 대비 유량 상승 (유량계·슬립 확인),True,I3,['I3'],HD2/1,flowmeter,알림,0.9549887693425321,True,2-1펌프 MDI
+2026-10-27 09:26:36.777238,Scale_Out___PT_P3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P3,['P3'],HD2/1,pump,알림,,True,2-1펌프 SOFT
+2026-10-27 14:20:01.446260,Scale_Out___PT_I3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I3,['I3'],HD2/1,pump,알림,,True,2-1펌프 MDI
+2026-10-29 07:52:05.488309,Scale_Out___PT_I3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I3,['I3'],HD2/1,pump,알림,,True,2-1펌프 MDI
+2026-10-29 07:52:05.488309,Scale_Out___PT_P3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P3,['P3'],HD2/1,pump,알림,,True,2-1펌프 SOFT
+2026-11-16 13:17:16.511406,Scale_Out___PT_I3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I3,['I3'],HD2/1,pump,알림,,True,2-1펌프 MDI
+2026-11-16 13:17:16.511406,Scale_Out___PT_P3,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P3,['P3'],HD2/1,pump,알림,,True,2-1펌프 SOFT

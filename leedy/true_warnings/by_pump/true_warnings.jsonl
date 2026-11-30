@@ -1,0 +1,18 @@
+{"pump": "P2", "event": "true_raised", "ts_kst": "2026-10-17 06:50:32.313", "streak_start": "2026-10-15 00:00", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "I7", "event": "true_raised", "ts_kst": "2026-10-17 06:50:39.542", "streak_start": "2026-10-15 00:00", "message": "토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심)"}
+{"pump": "P7", "event": "true_raised", "ts_kst": "2026-10-17 06:57:02.193", "streak_start": "2026-10-15 00:00", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}
+{"pump": "I2", "event": "true_raised", "ts_kst": "2026-10-17 07:23:12.878", "streak_start": "2026-10-15 00:00", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "P5", "event": "true_raised", "ts_kst": "2026-10-17 07:26:39.832", "streak_start": "2026-10-15 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I6", "event": "true_raised", "ts_kst": "2026-10-17 10:38:14.331", "streak_start": "2026-10-15 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "P4", "event": "true_raised", "ts_kst": "2026-10-19 07:14:01.665", "streak_start": "2026-10-16 00:00", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승 — 같은 시각 다른 펌프 2대도 같은 판정 (재료 온도·공정 조건 등 공통 원인 확인)"}
+{"pump": "I1", "event": "true_raised", "ts_kst": "2026-10-19 09:39:12.954", "streak_start": "2026-10-16 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I3", "event": "true_raised", "ts_kst": "2026-10-22 06:52:30.980", "streak_start": "2026-10-20 00:00", "message": "유량값 증가 · 같은 회전수 대비 유량 상승 (유량계·슬립 확인)"}
+{"pump": "I5", "event": "true_raised", "ts_kst": "2026-10-23 07:14:16.219", "streak_start": "2026-10-21 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I4", "event": "true_raised", "ts_kst": "2026-10-28 11:49:22.054", "streak_start": "2026-10-26 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "P3", "event": "true_raised", "ts_kst": "2026-10-29 07:47:13.516", "streak_start": "2026-10-27 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I4", "event": "true_cleared", "ts_kst": "2026-10-31 00:00:00.000", "streak_start": "2026-10-26 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I3", "event": "true_cleared", "ts_kst": "2026-11-01 00:00:00.000", "streak_start": "2026-10-20 00:00", "message": "유량값 증가 · 같은 회전수 대비 유량 상승 (유량계·슬립 확인)"}
+{"pump": "P3", "event": "true_cleared", "ts_kst": "2026-11-04 00:00:00.000", "streak_start": "2026-10-27 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I4", "event": "true_raised", "ts_kst": "2026-11-10 10:21:12.480", "streak_start": "2026-11-06 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "P3", "event": "true_raised", "ts_kst": "2026-11-11 14:07:20.301", "streak_start": "2026-11-09 00:00", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "P6", "event": "true_raised", "ts_kst": "2026-11-12 09:09:44.051", "streak_start": "2026-11-10 00:00", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}

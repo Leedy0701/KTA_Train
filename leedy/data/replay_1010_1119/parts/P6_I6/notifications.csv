@@ -1,0 +1,47 @@
+﻿time,relay,reason,priority,type,message,show,pump,pumps,head,part,level,evidence,relay_fallback,label
+2026-10-10 07:05:27.317921,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,0.5714667927677457,False,3-2펌프 ISO
+2026-10-10 07:32:52.644057,Scale_Out___PT_P6,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P6,['P6'],HD3/2,pump,알림,,True,3-2펌프 BACK
+2026-10-12 17:12:55.812191,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,1.5349563870837535,False,3-2펌프 ISO
+2026-10-13 07:07:56.346234,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,0.5176533960861728,False,3-2펌프 ISO
+2026-10-15 07:02:46.086109,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,0.6470509170115256,False,3-2펌프 ISO
+2026-10-16 07:44:31.859120,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,2.362640551572339,False,3-2펌프 ISO
+2026-10-17 09:28:26.858678,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,1.1981685164758726,False,3-2펌프 ISO
+2026-10-19 07:20:24.327341,Scale_Out___PT_I6,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I6,['I6'],HD3/2,pump,알림,,True,3-2펌프 ISO
+2026-10-20 07:02:54.145618,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,0.5161046869196659,False,3-2펌프 ISO
+2026-10-21 07:07:13.807100,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,0.5063811188096132,False,3-2펌프 ISO
+2026-10-22 07:09:37.293001,Scale_Out___PT_I6,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I6,['I6'],HD3/2,pump,알림,,True,3-2펌프 ISO
+2026-10-23 07:11:41.897810,Scale_Out___PT_I6,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,I6,['I6'],HD3/2,pump,알림,,True,3-2펌프 ISO
+2026-10-23 17:51:06.303485,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.75,False,3-2펌프 BACK
+2026-10-24 13:46:18.958720,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.972954768433199,False,3-2펌프 BACK
+2026-10-24 14:12:06.684589,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,1.3842841663290666,False,3-2펌프 ISO
+2026-10-26 07:03:56.063885,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,0.5138006207740359,False,3-2펌프 ISO
+2026-10-27 07:02:17.905005,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,1.7220546198078892,False,3-2펌프 ISO
+2026-10-28 07:02:48.918432,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,1.7173156441401116,False,3-2펌프 ISO
+2026-10-29 09:55:59.544048,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.6524310597912124,False,3-2펌프 ISO
+2026-10-29 11:52:54.926735,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.6676969231751562,False,3-2펌프 BACK
+2026-10-30 07:31:02.504169,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,1.1033472318009123,False,3-2펌프 ISO
+2026-10-31 07:16:00.576273,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,0.9792021902906484,False,3-2펌프 ISO
+2026-10-31 18:44:34.894501,Scale_Out___PT_P6,pump_pattern,6,pump,여러 지표가 복합적으로 변화함,True,P6,['P6'],HD3/2,pump,알림,,True,3-2펌프 BACK
+2026-11-02 08:32:11.403850,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.8869525843071346,False,3-2펌프 ISO
+2026-11-02 20:18:37.493657,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.8113767854866267,False,3-2펌프 BACK
+2026-11-03 07:47:04.136464,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.9216054223077487,False,3-2펌프 ISO
+2026-11-04 14:03:54.487050,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,1.13406022251887,False,3-2펌프 ISO
+2026-11-05 20:20:01.603044,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,2.7232052661258845,False,3-2펌프 ISO
+2026-11-06 09:13:51.194073,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,1.760141842218735,False,3-2펌프 ISO
+2026-11-09 07:16:31.575599,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,2.1503213502635674,False,3-2펌프 ISO
+2026-11-10 07:00:13.444489,Scale_Out___PT_I6,pump_line_resistance_low,3,pressure,토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심),True,I6,['I6'],HD3/2,pressure,알림,2.1593708236558125,False,3-2펌프 ISO
+2026-11-11 11:38:35.661771,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.9999999999999999,False,3-2펌프 BACK
+2026-11-11 12:58:01.290711,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.6846883481762541,False,3-2펌프 ISO
+2026-11-12 07:19:27.726876,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.9076424572812182,False,3-2펌프 BACK
+2026-11-12 08:11:45.734119,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.747738253144343,False,3-2펌프 ISO
+2026-11-13 07:00:27.719894,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.9166666666666666,False,3-2펌프 BACK
+2026-11-13 08:41:06.580732,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.7391571023969746,False,3-2펌프 ISO
+2026-11-14 09:03:16.407629,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.6336632818835899,False,3-2펌프 ISO
+2026-11-14 09:07:36.591655,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.9739821786756933,False,3-2펌프 BACK
+2026-11-16 07:07:02.109291,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,1.0547445639702868,False,3-2펌프 BACK
+2026-11-16 07:48:44.115282,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,2.2860922496209373,False,3-2펌프 ISO
+2026-11-17 07:01:02.469775,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,1.1624408833938078,False,3-2펌프 BACK
+2026-11-18 09:38:03.431526,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,0.6128888629430529,False,3-2펌프 BACK
+2026-11-18 14:46:53.912901,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,1.0456653289416074,False,3-2펌프 ISO
+2026-11-19 07:58:44.515313,Scale_Out___PT_P6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,P6,['P6'],HD3/2,pressure,알림,1.0084483454426354,False,3-2펌프 BACK
+2026-11-19 13:02:20.330580,Scale_Out___PT_I6,pump_line_resistance_high,3,pressure,토출 배관 저항 증가 · 같은 유량 대비 압력 상승(필터 점검),True,I6,['I6'],HD3/2,pressure,알림,0.5428803440410679,False,3-2펌프 ISO

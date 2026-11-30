@@ -1,0 +1,22 @@
+{"pump": "I2", "event": "true_raised", "ts_kst": "2026-10-19 14:02:53.902", "streak_start": "2026-10-15 18:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "P2", "event": "true_raised", "ts_kst": "2026-10-21 12:49:27.969", "streak_start": "2026-10-17 18:30", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}
+{"pump": "P7", "event": "true_raised", "ts_kst": "2026-10-21 13:43:34.828", "streak_start": "2026-10-17 18:30", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}
+{"pump": "I2", "event": "true_cleared", "ts_kst": "2026-10-22 06:30:00.000", "streak_start": "2026-10-15 18:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "I6", "event": "true_raised", "ts_kst": "2026-10-22 18:54:07.048", "streak_start": "2026-10-20 06:30", "message": "토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심)"}
+{"pump": "I6", "event": "true_cleared", "ts_kst": "2026-10-24 06:30:00.000", "streak_start": "2026-10-20 06:30", "message": "토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심)"}
+{"pump": "P5", "event": "true_raised", "ts_kst": "2026-10-26 18:31:14.047", "streak_start": "2026-10-23 06:30", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I2", "event": "true_raised", "ts_kst": "2026-10-27 07:03:37.178", "streak_start": "2026-10-23 12:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "P7", "event": "true_cleared", "ts_kst": "2026-10-29 06:30:00.000", "streak_start": "2026-10-17 18:30", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}
+{"pump": "P5", "event": "true_cleared", "ts_kst": "2026-10-31 06:30:00.000", "streak_start": "2026-10-23 06:30", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "P2", "event": "true_cleared", "ts_kst": "2026-11-01 06:30:00.000", "streak_start": "2026-10-17 18:30", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}
+{"pump": "I2", "event": "true_cleared", "ts_kst": "2026-11-01 06:30:00.000", "streak_start": "2026-10-23 12:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "I2", "event": "true_raised", "ts_kst": "2026-11-04 18:41:48.771", "streak_start": "2026-11-02 06:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "P2", "event": "true_raised", "ts_kst": "2026-11-04 18:41:48.771", "streak_start": "2026-11-02 06:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "P5", "event": "true_raised", "ts_kst": "2026-11-09 18:47:04.447", "streak_start": "2026-11-05 06:30", "message": "토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심)"}
+{"pump": "I2", "event": "true_cleared", "ts_kst": "2026-11-10 06:30:00.000", "streak_start": "2026-11-02 06:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "I7", "event": "true_raised", "ts_kst": "2026-11-10 06:51:20.996", "streak_start": "2026-11-05 18:30", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}
+{"pump": "P5", "event": "true_cleared", "ts_kst": "2026-11-12 06:30:00.000", "streak_start": "2026-11-05 06:30", "message": "토출 배관 저항 감소 · 같은 유량 대비 압력 하강 (노즐 열림·누설 의심)"}
+{"pump": "I2", "event": "true_raised", "ts_kst": "2026-11-13 07:05:26.657", "streak_start": "2026-11-10 12:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "I2", "event": "true_cleared", "ts_kst": "2026-11-14 06:30:00.000", "streak_start": "2026-11-10 12:30", "message": "헤드 토출 저항 증가 · POL·ISO 동시 압력 상승 (노즐·믹싱헤드 점검) — 헤드 HD1-2 P2·I2"}
+{"pump": "P5", "event": "true_raised", "ts_kst": "2026-11-14 18:52:55.396", "streak_start": "2026-11-12 06:30", "message": "펌프 운전 패턴 변화 · 여러 지표의 관계가 평소와 다름"}
+{"pump": "I1", "event": "true_raised", "ts_kst": "2026-11-14 20:10:49.363", "streak_start": "2026-11-12 06:30", "message": "토출 배관·노즐 저항 증가 · 같은 유량 대비 압력 상승"}

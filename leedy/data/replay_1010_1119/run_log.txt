@@ -1,0 +1,1 @@
+재생 2026-10-10 ~ 2026-11-19 (41일) · 묶음 7개 · backend = C:\Users\Home\KTA\KTA_Train\model_review_1103\backend · 진행 상황은 parts/*/run_log.txt
